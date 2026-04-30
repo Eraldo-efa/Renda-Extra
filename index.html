@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renda Extra - Guia Prático</title>
+    <style>
+        :root {
+            --primary: #25d366;
+            --secondary: #075e54;
+            --dark: #121212;
+            --text: #ffffff;
+            --accent: #ffcc00;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        header {
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 2.2rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+        .headline {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        .mockup {
+            width: 100%;
+            max-width: 300px;
+            margin: 20px auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            background: #333;
+            padding: 10px;
+        }
+        .benefits {
+            text-align: left;
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        .benefits ul {
+            list-style: none;
+            padding: 0;
+        }
+        .benefits li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .benefits li::before {
+            content: '✅';
+            margin-right: 10px;
+        }
+        .price {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .old-price {
+            text-decoration: line-through;
+            font-size: 1rem;
+            color: #888;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 20px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            transition: transform 0.2s;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+        #checkout {
+            display: none;
+            margin-top: 30px;
+            padding: 20px;
+            border: 2px dashed var(--primary);
+            border-radius: 15px;
+        }
+        .pix-box {
+            background: white;
+            color: black;
+            padding: 15px;
+            border-radius: 10px;
+            word-wrap: break-word;
+            font-family: monospace;
+            margin: 15px 0;
+        }
+        footer {
+            margin-top: 50px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TRANSFORME SEU CELULAR EM UMA MÁQUINA DE PIX DIÁRIO</h1>
+            <p class="headline">O Guia Prático para ganhar dinheiro todos os dias usando apenas o seu smartphone.</p>
+        </header>
+
+        <div class="mockup">
+            <div style="aspect-ratio: 9/16; background: linear-gradient(45deg, #121212, #333); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                <span style="font-weight: bold; color: #ffcc00;">E-BOOK PDF <br>RENDA EXTRA</span>
+            </div>
+        </div>
+
+        <div class="benefits">
+            <ul>
+                <li>Sem precisar de computador.</li>
+                <li>Método testado para iniciantes do zero.</li>
+                <li>Acesso imediato via WhatsApp<!--/E-mail-->.</li>
+                <li>Estratégias Reais (Sem promessas falsas).</li>
+            </ul>
+        </div>
+
+        <div class="price">
+            <span class="old-price">De R$ 29,90</span><br>
+            Por apenas R$ 1,50
+        </div>
+
+        <a href="#checkout" class="cta-button" onclick="document.getElementById('checkout').style.display='block';">QUERO MEU GUIA AGORA</a>
+
+        <div id="checkout">
+            <h3>PAGAMENTO VIA PIX</h3>
+            <p>Escaneie o QR Code ou use a chave abaixo:</p>
+            <div class="pix-box">
+            <!-- SUA-CHAVE-PIX-AQUI (E-mail, CPF ou Aleatória) -->
+		(034) 991227972
+            </div>
+            <p><strong>IMPORTANTE:</strong> Após o pagamento, clique no botão abaixo para enviar o comprovante e receber o acesso.</p>
+            <a href="https://wa.me/55DDD9XXXXXXXX?text=Olá, acabei de fazer o PIX do Guia de Renda Extra. Segue o comprovante!" 
+               class="cta-button" style="background-color: #25d366; font-size: 1rem; padding: 15px 25px;">
+                ENVIAR COMPROVANTE NO WHATSAPP
+            </a>
+        </div>
+
+        <footer>
+            &copy; 2024 Guia Renda Extra - Todos os direitos reservados.
+        </footer>
+    </div>
+</body>
+</html>
